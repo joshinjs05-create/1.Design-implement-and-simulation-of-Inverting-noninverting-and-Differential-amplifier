@@ -119,11 +119,14 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 
   **TABULATION:**
-<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 39 31" src="https://github.com/user-attachments/assets/ae254d03-4383-4062-a4e4-89efdd182aa0" />
+
 
 
 
   **Graph**
+
+
+<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 40 04" src="https://github.com/user-attachments/assets/1b67cbf0-be80-4b1d-9c26-4a520ad355a0" />
 
 
 
