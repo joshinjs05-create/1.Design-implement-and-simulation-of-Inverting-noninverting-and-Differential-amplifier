@@ -101,18 +101,13 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
-  
-<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 38 44" src="https://github.com/user-attachments/assets/f9e0af75-6144-4c36-8000-3df2e660f2e6" />
-
-
+  <img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 39 05" src="https://github.com/user-attachments/assets/8977d93b-bce6-4cb7-8cd1-e7200acea0a5" />
 
   **MODEL GRAPH:**
 
   **TABULATION:**
 
    />
-<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 39 31" src="https://github.com/user-attachments/assets/32de7abf-4ee5-4383-a5f5-9d79b997d28c" />
-
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
